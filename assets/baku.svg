@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
-<title id="title">Salam, dünya! • Ibrahim Gasimzade — System Engineer</title>
-<desc id="desc">At night on the Baku waterfront, a pulse of sound travels between a laptop and a phone.</desc>
+<title id="title">Salam, dünya! • Ibrahim Gasimzade — Platform Security Engineer</title>
+<desc id="desc">A terminal connects to a server through a shield on the Baku waterfront at night.</desc>
 <defs>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b1339"/><stop offset=".4" stop-color="#31387f"/><stop offset=".73" stop-color="#8863c5"/><stop offset="1" stop-color="#ffad98"/></linearGradient>
 <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#635ca2"/><stop offset=".55" stop-color="#252d68"/><stop offset="1" stop-color="#121436"/></linearGradient>
@@ -16,7 +16,7 @@
  .pulse{animation:travel 4.8s ease-in-out infinite alternate}
  .blink{animation:glow 3.1s ease-in-out infinite alternate}
  .star{animation:glow 2s ease-in-out -1.5s infinite alternate}
- @keyframes travel{0%,12%{transform:translateX(-80px)}88%,100%{transform:translateX(80px)}}
+ @keyframes travel{0%,12%{transform:translateX(-62px)}88%,100%{transform:translateX(62px)}}
  @keyframes glow{from{opacity:.35}to{opacity:1}}
 }
 </style>
@@ -199,24 +199,40 @@
 <rect x="679" y="211" width="215" height="123" rx="5" fill="url(#glass)"/>
 <path d="M650 341h273l-9 11H660Z" fill="#7588bd" stroke="#c6d2ff" stroke-width="3"/>
 <path d="M765 342h43" stroke="#182447" stroke-width="5"/>
-<rect x="1060" y="211" width="73" height="141" rx="13" fill="#0b1027" stroke="#ffc1e7" stroke-width="3"/>
-<rect x="1065" y="216" width="63" height="131" rx="10" fill="url(#glass)"/>
-<rect x="1084" y="220" width="25" height="7" rx="4" fill="#080d20"/>
-<path d="M1084 341h25" stroke="#d6e3fc" stroke-width="3"/>
+<rect x="1034" y="203" width="125" height="149" rx="10" fill="#0b1027" stroke="#c5b8ff" stroke-width="3"/>
 </g>
 <g fill="#77efff"><circle cx="695" cy="226" r="3"/><circle cx="706" cy="226" r="3" opacity=".65"/><circle cx="717" cy="226" r="3" opacity=".4"/></g>
-<path d="M690 279H1117" stroke="#121638" stroke-width="9"/>
-<path d="M690 279l427 .01" stroke="url(#wave)" stroke-width="3"/>
-<g stroke-linecap="round">
-<path d="M722 275v8M730 269v20M738 258v42M746 264v30M754 270v18M762 261v36M770 244v70M778 253v52M786 265v28M794 253v52M802 244v70M810 261v36M818 270v18M826 264v30M834 258v42M842 269v20M850 275v8" stroke="#77f1ff" stroke-width="4"/>
-<path d="M1076 275v8M1081 270v18M1086 264v30M1091 254v50M1096 266v26M1101 254v50M1106 264v30M1111 270v18M1116 275v8" stroke="#ffbef1" stroke-width="3"/>
+<g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M717 255l13 10-13 10m24 0h16" stroke="#71f5e7"/>
+<path d="M718 297h37m15 0h19m14 0h46" stroke="#acbaff"/>
+<path d="M777 265h31m12 0h13" stroke="#e9aefb"/>
+<path d="M902 279h132" stroke="#090f26" stroke-width="10"/>
+<path d="M902 279h132" stroke="#a4d4ff" stroke-width="3"/>
 </g>
-<g class="pulse"><circle cx="981" cy="279" r="16" fill="#d4cbff" opacity=".28"/><circle cx="981" cy="279" r="8" fill="white"/></g>
+<g transform="translate(1042 212)">
+<rect width="109" height="29" rx="4" fill="url(#glass)"/>
+<path d="M12 9v11m6-11v11m6-11v11m6-11v11m6-11v11m6-11v11" stroke="#869bd9" stroke-width="2"/>
+<circle cx="82" cy="14" r="3.5" fill="#bfacff"/><circle class="star" cx="96" cy="14" r="3.5" fill="#57ffe1"/></g>
+<g transform="translate(1042 246)">
+<rect width="109" height="29" rx="4" fill="url(#glass)"/>
+<path d="M12 9v11m6-11v11m6-11v11m6-11v11m6-11v11m6-11v11" stroke="#869bd9" stroke-width="2"/>
+<circle cx="82" cy="14" r="3.5" fill="#bfacff"/><circle class="blink" cx="96" cy="14" r="3.5" fill="#57ffe1"/></g>
+<g transform="translate(1042 280)">
+<rect width="109" height="29" rx="4" fill="url(#glass)"/>
+<path d="M12 9v11m6-11v11m6-11v11m6-11v11m6-11v11m6-11v11" stroke="#869bd9" stroke-width="2"/>
+<circle cx="82" cy="14" r="3.5" fill="#bfacff"/><circle class="star" cx="96" cy="14" r="3.5" fill="#57ffe1"/></g>
+<g transform="translate(1042 314)">
+<rect width="109" height="29" rx="4" fill="url(#glass)"/>
+<path d="M12 9v11m6-11v11m6-11v11m6-11v11m6-11v11m6-11v11" stroke="#869bd9" stroke-width="2"/>
+<circle cx="82" cy="14" r="3.5" fill="#bfacff"/><circle class="blink" cx="96" cy="14" r="3.5" fill="#57ffe1"/></g>
+<g class="pulse"><circle cx="968" cy="279" r="11" fill="#d4cbff" opacity=".28"/><circle cx="968" cy="279" r="5" fill="white"/></g>
+<path d="M968 233Q989 245 1001 245V275Q1001 304 968 321Q935 304 935 275V245Q947 245 968 233Z" fill="#0f1c3e" stroke="url(#wave)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M952 276l11 11 21-24" stroke="#72f8dc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <g font-family="Segoe UI,Arial,sans-serif">
 <path d="M67 95l12 10-12 10" stroke="#74f5ec" stroke-width="4" stroke-linecap="round" fill="none"/>
 <text x="94" y="114" font-family="Consolas,monospace" font-size="26" fill="#7bf5f1">Salam, dünya!<tspan class="blink" dx="5">_</tspan></text>
 <text x="62" y="194" font-size="58" font-weight="700" letter-spacing="-1.7" fill="#f8faff">Ibrahim Gasimzade</text>
-<text x="66" y="248" font-size="32" fill="#bdcafa">System Engineer</text>
+<text x="66" y="248" font-size="32" fill="#bdcafa">Platform Security Engineer</text>
 </g>
 <path d="M67 298l59 .01m10 0h22m10 0h8" stroke="url(#wave)" stroke-width="4" stroke-linecap="round"/>
 </g></svg>
