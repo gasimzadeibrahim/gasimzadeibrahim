@@ -1,6 +1,6 @@
 <img src="./assets/baku.svg" width="100%" alt="Salam, dünya! Ibrahim Gasimzade · Platform Security Engineer. A terminal connects to a server through a shield against the Baku skyline.">
 
-**Lead Security Engineer at AzInTelecom** · Baku, Azerbaijan · [LinkedIn](https://linkedin.com/in/ibrahim-gasimzade)
+Baku, Azerbaijan · [LinkedIn](https://linkedin.com/in/ibrahim-gasimzade)
 
 I started in IT support in 2018, went on to manage Linux and Windows infrastructure, and now build security platforms. My work centers on who can access a system, what happens during a session, and how quickly a security team can respond.
 
