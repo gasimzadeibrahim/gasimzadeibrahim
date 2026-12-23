@@ -1,8 +1,6 @@
-<img src="./assets/baku.svg" width="100%" alt="Salam, dünya! Ibrahim Gasimzade · Platform Security Engineer. A terminal connects to a server through a shield against the Baku skyline.">
+<img src="./assets/baku.svg" width="100%" alt="Hello, World! Ibrahim Gasimzade · Platform Security Engineer. A terminal connects to a server through a shield against the Baku skyline.">
 
 Baku, Azerbaijan · [LinkedIn](https://linkedin.com/in/ibrahim-gasimzade)
-
-I started in IT support in 2018, went on to manage Linux and Windows infrastructure, and now build security platforms. My work centers on who can access a system, what happens during a session, and how quickly a security team can respond.
 
 ## What I build
 
@@ -25,16 +23,3 @@ I also taught Linux administration at **STEP IT Academy Azerbaijan**. My student
 `C#` · `.NET 10` · [Architecture](https://github.com/gasimzadeibrahim/PodPong/blob/main/docs/ARCHITECTURE.md) · [Tests](https://github.com/gasimzadeibrahim/PodPong/blob/main/docs/TEST-REPORT.md)
 
 <details>
-<summary><strong>Azərbaycanca oxu</strong></summary>
-
-Salam, mən İbrahiməm. Bakıda, **AzInTelecom-da aparıcı təhlükəsizlik mühəndisi** işləyirəm. 2018-ci ildə texniki dəstək sahəsində işə başlamışam. Sonra Linux və Windows sistemlərini idarə etmişəm. İndi təhlükəsizlik platformaları qururam.
-
-- **Girişə nəzarət.** CyberArk PAM platformasının tətbiqinə rəhbərlik etmişəm. Kənar mütəxəssislərin sistemlərə nəzarət altında qoşulması və sessiyaların qeydə alınması üçün həllər qurmuşam.
-- **Təhlükəsizlik əməliyyatları.** Cortex XSOAR və Cortex XDR vasitəsilə insidentlərə cavab proseslərini avtomatlaşdırmışam.
-- **Monitorinq.** Sistem jurnallarını toplamaq və yönləndirmək üçün Elastic Stack, Filebeat və Cribl-dən istifadə etmişəm. Monitorinq üçün yüksək əlçatanlıqlı Zabbix klasteri qurmuşam.
-
-**STEP IT Academy Azerbaijan**-da Linux sistemlərinin idarə edilməsini tədris etmişəm. RHCE, RHCSA və CKA sertifikatlarım var.
-
-Şəxsi layihəm [PodPong](https://github.com/gasimzadeibrahim/PodPong) AirPods-u Windows 11 kompüteri ilə iPhone arasında avtomatik keçirir. Proqram aktiv zənglərə müdaxilə etmir və əlavə drayver tələb etmir.
-
-</details>
